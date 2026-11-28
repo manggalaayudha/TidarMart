@@ -48,7 +48,7 @@ e-commerce menggunakan sumber daya komputasi terbatas.
 - [x] Dataset Generation
 - [x] Notebook Initialization and Validation
 - [x] HDFS Data Ingestion
-- [ ] Data Profiling
+- [x] Data Profiling
 - [ ] ETL and Data Cleaning
 - [ ] Batch Analytics
 - [ ] Customer Segmentation and RFM Analysis
