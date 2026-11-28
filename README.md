@@ -49,7 +49,7 @@ e-commerce menggunakan sumber daya komputasi terbatas.
 - [x] Notebook Initialization and Validation
 - [x] HDFS Data Ingestion
 - [x] Data Profiling
-- [ ] ETL and Data Cleaning
+- [x] ETL and Data Cleaning
 - [ ] Batch Analytics
 - [ ] Customer Segmentation and RFM Analysis
 - [ ] MongoDB Integration
