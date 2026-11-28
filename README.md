@@ -45,7 +45,7 @@ e-commerce menggunakan sumber daya komputasi terbatas.
 - [x] Environment Preparation
 - [x] HDFS Validation
 - [x] MongoDB Validation
-- [ ] Dataset Generation
+- [x] Dataset Generation
 - [ ] HDFS Data Ingestion
 - [ ] Data Profiling
 - [ ] ETL and Data Cleaning
