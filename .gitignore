@@ -1,0 +1,42 @@
+# Dataset
+data_proyek/
+
+# Generated output
+hasil/
+models/
+*.parquet
+
+# Spark
+spark-warehouse/
+metastore_db/
+derby.log
+checkpoint/
+checkpoints/
+spark-events/
+
+# Jupyter Notebook
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# Environment and credentials
+.env
+.env.*
+.venv/
+venv/
+
+# Temporary files
+*.tmp
+*.swp
+.DS_Store
+
+# Video documentation
+*.mp4
+*.mkv
+*.webm
+
+# Local diagnostic logs
+logs/
