@@ -53,7 +53,7 @@ e-commerce menggunakan sumber daya komputasi terbatas.
 - [x] Batch Analytics
 - [x] RFM and Pareto Analysis
 - [x] MongoDB Integration
-- [ ] Structured Streaming
+- [x] Structured Streaming
 - [ ] Machine Learning
 - [ ] Customer Segmentation
 - [ ] Streaming Prediction
