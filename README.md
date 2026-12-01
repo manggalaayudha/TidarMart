@@ -51,10 +51,11 @@ e-commerce menggunakan sumber daya komputasi terbatas.
 - [x] Data Profiling
 - [x] ETL and Data Cleaning
 - [x] Batch Analytics
-- [ ] Customer Segmentation and RFM Analysis
-- [ ] MongoDB Integration
+- [x] RFM and Pareto Analysis
+- [x] MongoDB Integration
 - [ ] Structured Streaming
 - [ ] Machine Learning
+- [ ] Customer Segmentation
 - [ ] Streaming Prediction
 - [ ] Performance Evaluation
 - [ ] Final Documentation
