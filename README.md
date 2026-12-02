@@ -56,6 +56,6 @@ e-commerce menggunakan sumber daya komputasi terbatas.
 - [x] Structured Streaming
 - [x] Machine Learning
 - [x] Customer Segmentation
-- [ ] Streaming Prediction
-- [ ] Performance Evaluation
+- [x] Streaming Prediction
+- [x] Performance Evaluation
 - [ ] Final Documentation
