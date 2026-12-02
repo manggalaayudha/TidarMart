@@ -13,12 +13,18 @@ Universitas Tidar
 - Nama: Bagus Manggala Yudha
 - NPM: 2505060057
 - Varian: 1
+- Seed: 60057
 
 ## Deskripsi Proyek
 
 TidarMart Data Platform merupakan prototipe sistem Big Data
-end-to-end untuk mengolah lebih dari dua juta baris data transaksi
+end-to-end untuk mengolah lebih dari dua juta baris data
 e-commerce menggunakan sumber daya komputasi terbatas.
+
+Sistem mencakup penyimpanan terdistribusi, data profiling,
+ETL, analitik batch, penyimpanan NoSQL, pemrosesan streaming,
+Machine Learning, serta integrasi prediksi risiko pembatalan
+pesanan secara real-time.
 
 ## Teknologi
 
@@ -32,13 +38,88 @@ e-commerce menggunakan sumber daya komputasi terbatas.
 - Spark SQL
 - Spark Structured Streaming
 - Spark MLlib
+- Matplotlib
 
 ## Konfigurasi Spark
 
+- Application Name: TidarMart
 - Master: local[2]
 - Driver Memory: 1536m
 - Shuffle Partitions: 4
 - Adaptive Query Execution: true
+- HDFS Replication: 1
+
+## Dataset
+
+- Transaksi batch: 2.010.000 record
+- Pelanggan: 50.000 record
+- Produk: 5.000 record
+- Transaksi streaming: 100.500 record
+- Total: 2.165.500 record
+- Format: CSV dan JSON
+- Jumlah file: 26
+
+## Tahapan Implementasi
+
+1. HDFS Data Ingestion
+2. Data Quality Profiling
+3. ETL and Parquet Storage
+4. Batch Analytics
+5. MongoDB Integration
+6. Structured Streaming
+7. Machine Learning
+8. Integration and Performance Optimization
+
+## Hasil Utama
+
+- Transaksi bersih: 1.992.974 record
+- Penghematan penyimpanan Parquet: 76,53%
+- Pelanggan penyumbang sekitar 80% omzet: 34,25%
+- Pelanggan terindikasi churn: 7.075
+- Profil pelanggan MongoDB: 49.371 dokumen
+- Transaksi streaming bersih: 99.617 record
+- Prediksi pesanan berisiko tinggi: 41.505
+
+## Machine Learning
+
+### Classification
+
+Prediksi risiko pembatalan pesanan menggunakan Logistic
+Regression dan Random Forest.
+
+| Model | AUC | Accuracy | F1-Score |
+| --- | --- | --- | --- |
+| Logistic Regression | 0.6122 | 0.6010 | 0.6387 |
+| Random Forest | 0.6102 | 0.5875 | 0.6273 |
+
+Logistic Regression dipilih untuk integrasi prediksi streaming
+berdasarkan hasil evaluasi model.
+
+### Clustering
+
+Segmentasi pelanggan menggunakan K-Means berdasarkan
+Recency, Frequency, dan Monetary (RFM).
+
+- Optimal K: 2
+- Validation Silhouette Score: 0.9012
+- Testing Silhouette Score: 0.8963
+- Regular Customers: 47.016
+- High-Value Loyal Customers: 1.981
+
+Seluruh model final disimpan pada HDFS dan dapat dimuat
+kembali menggunakan Spark MLlib.
+
+## Menjalankan Proyek
+
+1. Aktifkan environment conda bigdata.
+2. Pastikan Hadoop dan MongoDB berjalan.
+3. Siapkan dataset menggunakan generator yang disediakan.
+4. Jalankan JupyterLab dari direktori proyek.
+5. Buka notebook 2505060057_BagusManggalaYudha_Proyek.ipynb.
+6. Jalankan seluruh cell secara berurutan.
+
+Dataset dan model hasil pelatihan tidak disertakan dalam
+repository karena dapat dihasilkan kembali melalui notebook.
 
 ## Development Roadmap
 
@@ -58,4 +139,21 @@ e-commerce menggunakan sumber daya komputasi terbatas.
 - [x] Customer Segmentation
 - [x] Streaming Prediction
 - [x] Performance Evaluation
-- [ ] Final Documentation
+- [x] Data Visualization
+- [x] Notebook Refactoring
+- [x] End-to-End Testing
+- [ ] Final Report
+- [ ] Presentation Slides
+- [ ] Demo Video
+- [ ] Final Submission
+
+## Project Status
+
+Technical implementation completed.
+
+The notebook has passed end-to-end testing.
+Final documentation and submission are in progress.
+
+## Version
+
+v1.0.0 - Final Technical Release
