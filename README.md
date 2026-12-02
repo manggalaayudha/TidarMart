@@ -54,8 +54,8 @@ e-commerce menggunakan sumber daya komputasi terbatas.
 - [x] RFM and Pareto Analysis
 - [x] MongoDB Integration
 - [x] Structured Streaming
-- [ ] Machine Learning
-- [ ] Customer Segmentation
+- [x] Machine Learning
+- [x] Customer Segmentation
 - [ ] Streaming Prediction
 - [ ] Performance Evaluation
 - [ ] Final Documentation
